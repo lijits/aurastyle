@@ -1,16 +1,28 @@
-# React + Vite
+# AuraStyle
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+AuraStyle is a full-stack MERN e-commerce storefront designed around ethnic and bridal collections, smart shopping convenience, and role-based store management.
 
-Currently, two official plugins are available:
+## Special Properties & Key Features
+- **Occasion & Category Discovery:** Filter products by category, occasion, and search to find items for weddings, festivals, parties, and daily wear.
+- **Nearby Delivery Hub ETAs:** Displays estimated delivery timelines based on nearby hub availability.
+- **Advance / Installment Deposit Checkout:** Supports partial advance deposits on eligible items, tracking both the amount payable today and remaining balance.
+- **Cart & Order Persistence:** Preserves cart selections and order history across sessions, with full backend persistence via MongoDB.
+- **Admin Dashboard & Catalog CRUD:** Dedicated admin view to monitor orders, update order statuses (`Processing`, `Shipped`, `Delivered`, `Cancelled`), and add, edit, or delete products.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend:** React, Vite, Bootstrap, CSS
+- **Backend:** Node.js, Express, MongoDB, Mongoose, JWT, Bcrypt
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### 1. Backend
+```bash
+cd backend
+npm install
+npm run dev:server
+```
+### 2. Frontend
+```bash
+npm install
+npm run dev
+```
